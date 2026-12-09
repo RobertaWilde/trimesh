@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid74577",
+  "B": "/home/dev/feedback/uid74577",
+  "sha": "f76da0b7a3d713877c154cf7fc64bd32d6a686fb",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "mikedh",
+    "repo": "trimesh",
+    "sha": "f76da0b7a3d713877c154cf7fc64bd32d6a686fb"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "trimesh",
+    "cloneUrl": "https://github.com/RobertaWilde/trimesh.git"
+  },
+  "at": "2026-12-09T07:05:22.475Z"
+}
